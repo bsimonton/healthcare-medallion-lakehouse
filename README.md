@@ -2,7 +2,7 @@
 
 An end-to-end **Bronze → Silver → Gold** healthcare analytics architecture built in **Python** and **DuckDB SQL** that unifies **15,000 outpatient EHR scheduling records** with **50,000 continuous wearable telemetry events** (`Heart Rate`, `Systolic Blood Pressure`, and `Blood Glucose`) under **HIPAA Safe Harbor (`45 CFR § 164.514(b)`)** de-identification controls.
 
-<img width="1581" height="753" alt="image" src="https://github.com/user-attachments/assets/8e9d924f-4e4d-4ae4-b6e8-2d7572804aa7" />
+![Clinical Triage Dashboard](powerbi/dashboard_preview.png)
 
 
 ---
